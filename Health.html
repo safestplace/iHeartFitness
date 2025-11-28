@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phi.tness - Anatomy of Strength</title>
+  <link rel="stylesheet" href="css/Style.css">
+  <link rel="stylesheet" href="css/Health.css">
+  <link rel="icon" type="image/png" href="images/Placeholder.png">
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="header-wrapper">
+      <div class="logo-container">
+        <img src="images/Placeholder_modified.png" alt="Phi.tness Logo">
+        <h1 class="Phi_tness_logo">
+          <a href="index.html">Phi.tness</a>
+        </h1>
+      </div>
+
+      <nav class="homepage-buttons">
+        <a href="Health.html" class="btn">Health</a>
+        <a href="Nutrition.html" class="btn">Nutrition</a>
+        <a href="Tracker.html" class="btn">Tracker</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container" style="padding-top: 60px; padding-bottom: 60px;">
+    <div class="health-layout">
+
+      <div class="map-container">
+        <h2 class="section-title" style="text-align: left;">Anatomy Map</h2>
+        <p class="section-subtitle" style="text-align: left; margin-bottom: 20px;">Select a muscle group to reveal
+          targeted exercises.</p>
+
+        <div class="image-wrapper">
+          <img src="images/person.png" usemap="#image-map" id="human" alt="Human Anatomy Map">
+          <map name="image-map">
+            <area alt="arms1" title="Arms" href="#infoBox"
+              data-text="Dips are a superior compound movement for triceps and chest. Scale them by adjusting your leg position or adding weight."
+              data-gif="images/dip.gif"
+              coords="41,292,54,258,62,239,69,228,74,203,78,172,83,140,105,123,125,115,116,191,110,212,104,228,103,238,62,307"
+              shape="poly">
+
+            <area alt="arms2" title="Arms" href="#infoBox"
+              data-text="Dips are a superior compound movement for triceps and chest. Scale them by adjusting your leg position or adding weight."
+              data-gif="images/dip.gif"
+              coords="208,119,218,202,225,218,227,236,234,252,274,303,292,288,275,244,260,223,256,202,245,148,238,130,226,121"
+              shape="poly">
+
+            <area alt="chest" title="Chest" href="#infoBox"
+              data-text="Pushups are the foundational chest exercise. Master the standard form before progressing to diamond or weighted variations."
+              data-gif="images/pushUp.gif" coords="120,229,213,227,218,198,208,115,185,108,138,106,125,117,115,197"
+              shape="poly">
+
+            <area alt="core" title="Core" href="#infoBox"
+              data-text="The plank builds isometric strength in the core. Focus on maintaining a straight line from head to heels."
+              data-gif="images/plank.gif" coords="106,336,228,336,227,316,214,246,214,228,120,227,114,264,106,307"
+              shape="poly">
+
+            <area alt="legs1" title="Legs" href="#infoBox"
+              data-text="Squats are the king of leg exercises. They build power in the quads, hamstrings, and glutes."
+              data-gif="images/squat.gif"
+              coords="110,557,138,560,150,469,146,448,158,410,166,339,106,337,112,391,114,414,110,446,104,478,112,520"
+              shape="poly">
+
+            <area alt="legs2" title="Legs" href="#infoBox"
+              data-text="Squats are the king of leg exercises. They build power in the quads, hamstrings, and glutes."
+              data-gif="images/squat.gif"
+              coords="201,561,222,558,231,475,224,424,222,408,230,383,228,337,174,339,184,426,191,451,187,466,199,526,194,544"
+              shape="poly">
+          </map>
+        </div>
+      </div>
+
+      <div class="info-panel">
+        <div id="pageInfo">
+          <h3>Exercise Guide</h3>
+          <p>
+            Interactive learning is the best way to understand your physiology.
+            Click on any muscle group on the diagram to view specific exercises,
+            technique tips, and visual demonstrations.
+          </p>
+          <p style="margin-top: 20px; font-style: italic; color: var(--color-text-main);">
+            "Strength does not come from physical capacity. It comes from an indomitable will."
+          </p>
+        </div>
+        <div id="infoBox"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h3>Phi.tness</h3>
+      <p>
+        © 2025 Phi.tness. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/Health.js"></script>
+
+</body>
+
+</html>

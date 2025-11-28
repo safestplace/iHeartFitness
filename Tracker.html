@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phi.tness - Daily Tracker</title>
+    <link rel="stylesheet" href="css/Style.css">
+    <link rel="stylesheet" href="css/Tracker.css">
+    <link rel="icon" type="image/png" href="images/Placeholder.png">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-wrapper">
+            <div class="logo-container">
+                <img src="images/Placeholder_modified.png" alt="Phi.tness Logo">
+                <h1 class="Phi_tness_logo">
+                    <a href="index.html">Phi.tness</a>
+                </h1>
+            </div>
+
+            <nav class="homepage-buttons">
+                <a href="Health.html" class="btn">Health</a>
+                <a href="Nutrition.html" class="btn">Nutrition</a>
+                <a href="Tracker.html" class="btn">Tracker</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px; padding-bottom: 60px;">
+
+        <div class="tracker-header">
+            <h2 class="page-title">Daily Tracker</h2>
+            <p class="section-subtitle">"What gets measured gets managed."</p>
+        </div>
+
+        <section class="tracker-wrapper">
+            <!-- Input Section -->
+            <div class="tracker-input-section">
+                <div class="tracker-tabs">
+                    <button class="tracker-tab active" data-tab="water">Water Intake</button>
+                    <button class="tracker-tab" data-tab="calories">Calorie Intake</button>
+                </div>
+
+                <!-- Water Panel -->
+                <div class="tracker-panel active" id="water">
+                    <p class="panel-instruction">Log your hydration.</p>
+
+                    <div class="input-grid">
+                        <div class="input-card" data-value="100">
+                            <div class="icon-box"><img src="images/Water_Drop.png" alt="100ml"></div>
+                            <span>100 ml</span>
+                        </div>
+                        <div class="input-card" data-value="250">
+                            <div class="icon-box"><img src="images/Water_Cup.png" alt="250ml"></div>
+                            <span>250 ml</span>
+                        </div>
+                        <div class="input-card" data-value="500">
+                            <div class="icon-box"><img src="images/Water_Jug.png" alt="500ml"></div>
+                            <span>500 ml</span>
+                        </div>
+                        <div class="input-card" data-value="1000">
+                            <div class="icon-box"><img src="images/Water_bottle.png" alt="1L"></div>
+                            <span>1 L</span>
+                        </div>
+                        <div class="input-card custom">
+                            <div class="icon-box"><img src="images/Question_bottle.png" alt="Custom"></div>
+                            <input type="number" class="custom-inputW" placeholder="Custom">
+                            <span>ml</span>
+                        </div>
+                    </div>
+
+                    <div class="total-display">
+                        <span>Total Today:</span>
+                        <span id="water-total" class="total-value">0</span>
+                        <span class="unit">ml</span>
+                    </div>
+                </div>
+
+                <!-- Calories Panel -->
+                <div class="tracker-panel" id="calories">
+                    <p class="panel-instruction">Log your nutrition.</p>
+
+                    <div class="input-grid">
+                        <div class="input-card" data-value="100">
+                            <div class="icon-box"><img src="images/Apple.png" alt="100cal"></div>
+                            <span>100 cal</span>
+                        </div>
+                        <div class="input-card" data-value="250">
+                            <div class="icon-box"><img src="images/Popcorn.png" alt="250cal"></div>
+                            <span>250 cal</span>
+                        </div>
+                        <div class="input-card" data-value="500">
+                            <div class="icon-box"><img src="images/Dinner_plate.png" alt="500cal"></div>
+                            <span>500 cal</span>
+                        </div>
+                        <div class="input-card" data-value="1000">
+                            <div class="icon-box"><img src="images/Donut.png" alt="1000cal"></div>
+                            <span>1000 cal</span>
+                        </div>
+                        <div class="input-card custom">
+                            <div class="icon-box"><img src="images/Question_Plate.png" alt="Custom"></div>
+                            <input type="number" class="custom-inputC" placeholder="Custom">
+                            <span>cal</span>
+                        </div>
+                    </div>
+
+                    <div class="total-display">
+                        <span>Total Today:</span>
+                        <span id="cal-total" class="total-value">0</span>
+                        <span class="unit">cal</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="tracker-stats-section">
+                <div class="tracker-tabsR">
+                    <button class="tracker-tabR active" data-tab="r-water">Water Stats</button>
+                    <button class="tracker-tabR" data-tab="r-calories">Calorie Stats</button>
+                </div>
+
+                <!-- Water Stats -->
+                <div class="tracker-panelR active" id="r-water">
+                    <h3>Daily Summary</h3>
+                    <div class="progress-container">
+                        <div class="progress-label">
+                            <span>Today</span>
+                            <span id="today-ml">0 / 2000 ml</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="today-bar" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <h3>Weekly Overview</h3>
+                    <div class="weekly-chart">
+                        <div class="chart-col">
+                            <div class="bar" id="bar-mon"></div><span>M</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar" id="bar-tue"></div><span>T</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar" id="bar-wed"></div><span>W</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar" id="bar-thu"></div><span>T</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar" id="bar-fri"></div><span>F</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar" id="bar-sat"></div><span>S</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar" id="bar-sun"></div><span>S</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calorie Stats -->
+                <div class="tracker-panelR" id="r-calories">
+                    <h3>Daily Summary</h3>
+                    <div class="progress-container">
+                        <div class="progress-label">
+                            <span>Today</span>
+                            <span id="cal-today-total">0 / 2000 cal</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill cal-fill" id="cal-today-bar" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <h3>Weekly Overview</h3>
+                    <div class="weekly-chart">
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-mon"></div><span>M</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-tue"></div><span>T</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-wed"></div><span>W</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-thu"></div><span>T</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-fri"></div><span>F</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-sat"></div><span>S</span>
+                        </div>
+                        <div class="chart-col">
+                            <div class="bar cal-bar" id="cal-sun"></div><span>S</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="daily-progress-box">
+            <p id="water-progress">Log your water intake to see progress.</p>
+            <p id="calorie-progress">Log your calories to see progress.</p>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h3>Phi.tness</h3>
+            <p>
+                © 2025 Phi.tness. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/Tracker.js"></script>
+</body>
+
+</html>

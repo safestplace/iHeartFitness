@@ -1,0 +1,97 @@
+/* Health Page Specific Styles */
+
+.health-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.map-container {
+  background: var(--color-bg);
+  padding: 20px;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+#human {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  /* Optional: subtle filter to match theme if the image is colored */
+  /* filter: grayscale(50%); */
+}
+
+.info-panel {
+  background: var(--color-bg-alt);
+  padding: 40px;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--color-border);
+  min-height: 500px;
+}
+
+#pageInfo h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+#infoBox {
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid var(--color-border);
+  display: none;
+  /* Hidden by default until clicked */
+  animation: fadeIn 0.5s ease;
+}
+
+#infoBox h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+#infoBox p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+#infoBox img {
+  border-radius: var(--border-radius);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-border);
+  width: 100%;
+  max-width: 400px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .health-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .image-wrapper {
+    width: 100%;
+    text-align: center;
+  }
+}

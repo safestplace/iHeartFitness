@@ -1,0 +1,164 @@
+/* --- Nutrition Page Specific Styles --- */
+
+/* Header Section */
+.nutrition-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-title {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-sm);
+    letter-spacing: -1px;
+}
+
+.page-subtitle {
+    font-size: 1.25rem;
+    color: var(--color-text-light);
+    font-style: italic;
+    font-family: var(--font-heading);
+}
+
+/* Layout Grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+/* Main Content Blocks */
+.block {
+    margin-bottom: var(--spacing-lg);
+}
+
+.block h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 10px;
+}
+
+.block p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-sm);
+}
+
+.block a {
+    color: var(--color-text-main);
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.block a:hover {
+    color: var(--color-accent);
+}
+
+/* Styled List */
+.styled-list {
+    list-style: none;
+    padding: 0;
+}
+
+.styled-list li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    padding-left: 20px;
+    position: relative;
+    color: var(--color-text-muted);
+}
+
+.styled-list li::before {
+    content: '•';
+    color: var(--color-accent);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.styled-list strong {
+    color: var(--color-text-main);
+}
+
+/* Sidebar & BMI Calculator */
+.sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+.bmi-section {
+    background: var(--color-bg-alt);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--color-border);
+}
+
+.bmi-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.bmi-intro {
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--color-text-light);
+}
+
+.bmi-form .form-group {
+    margin-bottom: 15px;
+}
+
+.bmi-form label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.bmi-form input,
+.bmi-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.bmi-result-box p {
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#bmi-output {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+        margin-top: var(--spacing-lg);
+    }
+
+    .page-title {
+        font-size: 3rem;
+    }
+}

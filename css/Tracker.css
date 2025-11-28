@@ -1,0 +1,277 @@
+/* Tracker Page Styles */
+
+.tracker-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.page-title {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.tracker-wrapper {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* Tabs */
+.tracker-tabs,
+.tracker-tabsR {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 10px;
+}
+
+.tracker-tab,
+.tracker-tabR {
+    background: transparent;
+    border: none;
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--color-text-light);
+    cursor: pointer;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.tracker-tab.active,
+.tracker-tabR.active {
+    color: var(--color-text-main);
+    border-bottom: 2px solid var(--color-accent);
+}
+
+.tracker-tab:hover,
+.tracker-tabR:hover {
+    color: var(--color-text-main);
+}
+
+/* Panels */
+.tracker-panel,
+.tracker-panelR {
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.tracker-panel.active,
+.tracker-panelR.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel-instruction {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+/* Input Grid */
+.input-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.input-card {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.input-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.input-card:active {
+    transform: translateY(0);
+}
+
+.icon-box {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.icon-box img {
+    max-height: 100%;
+    width: auto;
+    /* Optional: filter to make icons grayscale if desired */
+    /* filter: grayscale(100%); */
+}
+
+.input-card span {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.input-card.custom {
+    cursor: default;
+}
+
+.input-card.custom:hover {
+    transform: none;
+    box-shadow: none;
+    border-color: var(--color-border);
+}
+
+.custom-inputW,
+.custom-inputC {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* Total Display */
+.total-display {
+    background: var(--color-bg-alt);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 10px;
+}
+
+.total-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    font-family: var(--font-heading);
+}
+
+.unit {
+    font-size: 1rem;
+    color: var(--color-text-muted);
+}
+
+/* Stats Section */
+.tracker-stats-section {
+    background: var(--color-bg-alt);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    height: fit-content;
+}
+
+.tracker-stats-section h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+.tracker-stats-section h3:first-of-type {
+    margin-top: 0;
+}
+
+/* Progress Bar */
+.progress-container {
+    margin-bottom: 30px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.progress-bar-bg {
+    height: 10px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: #3498db;
+    /* Water color */
+    transition: width 0.5s ease;
+}
+
+.cal-fill {
+    background: #e74c3c;
+    /* Calorie color */
+}
+
+/* Weekly Chart */
+.weekly-chart {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 150px;
+    padding-top: 20px;
+}
+
+.chart-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+}
+
+.bar {
+    width: 12px;
+    background: #3498db;
+    border-radius: 2px;
+    height: 2px;
+    /* Default height */
+    transition: height 0.5s ease;
+}
+
+.cal-bar {
+    background: #e74c3c;
+}
+
+.chart-col span {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
+/* Daily Progress Box (Footer message) */
+.daily-progress-box {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .tracker-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title {
+        font-size: 2.5rem;
+    }
+}

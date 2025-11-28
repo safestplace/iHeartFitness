@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phi.tness - Nutrition & Wellness</title>
+    <link rel="stylesheet" href="css/Style.css">
+    <link rel="stylesheet" href="css/Nutrition.css">
+    <link rel="icon" type="image/png" href="images/Placeholder.png">
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-wrapper">
+            <div class="logo-container">
+                <img src="images/Placeholder_modified.png" alt="Phi.tness Logo">
+                <h1 class="Phi_tness_logo">
+                    <a href="index.html">Phi.tness</a>
+                </h1>
+            </div>
+
+            <nav class="homepage-buttons">
+                <a href="Health.html" class="btn">Health</a>
+                <a href="Nutrition.html" class="btn">Nutrition</a>
+                <a href="Tracker.html" class="btn">Tracker</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 60px; padding-bottom: 60px;">
+
+        <div class="nutrition-header">
+            <h1 class="page-title">Fuel Your Ambition</h1>
+            <p class="page-subtitle">"Let food be thy medicine and medicine be thy food."</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="main-content">
+                <section class="block">
+                    <h2>The Science of Eating</h2>
+                    <p>
+                        Nutrition is the foundation of a high-performance life. It’s not just about calories; it’s about
+                        macro and micronutrients that power your cells.
+                        Proper nutrition regulates mood, energy levels, and long-term health. Poor dietary choices are
+                        directly linked to chronic issues like obesity,
+                        <a href="https://my.clevelandclinic.org/health/diseases/7104-diabetes"
+                            target="_blank">diabetes</a>, and <a
+                            href="https://my.clevelandclinic.org/health/diseases/24129-heart-disease"
+                            target="_blank">heart disease</a>.
+                    </p>
+                    <p>
+                        <strong>Your body is a temple. Treat it with respect.</strong>
+                    </p>
+                </section>
+
+                <section class="block">
+                    <h2>Principles of a Healthy Diet</h2>
+                    <ul class="styled-list">
+                        <li><strong>Diversity:</strong> Incorporate a rainbow of fruits, vegetables, whole grains, and
+                            lean proteins.</li>
+                        <li><strong>Control:</strong> Be mindful of portion sizes. Listen to your body's satiety
+                            signals.</li>
+                        <li><strong>Purity:</strong> Minimize processed foods and refined sugars. Eat real food.</li>
+                        <li><strong>Hydration:</strong> Water is life. Drink consistently throughout the day.</li>
+                        <li><strong>Preparation:</strong> Plan your meals. Success favors the prepared.</li>
+                    </ul>
+                </section>
+
+                <section class="block">
+                    <h2>Understanding BMI</h2>
+                    <p>
+                        Body Mass Index (BMI) is a screening tool that can indicate whether a person is underweight, at
+                        a healthy weight, overweight, or obese.
+                        While not a perfect measure of health, it provides a useful baseline for understanding your
+                        weight relative to your height.
+                    </p>
+                </section>
+            </div>
+
+            <aside class="sidebar">
+                <section class="bmi-section">
+                    <h3>BMI Calculator</h3>
+                    <p class="bmi-intro">Calculate your Body Mass Index to get a baseline of your health status.</p>
+
+                    <div class="bmi-form">
+                        <div class="form-group">
+                            <label>Age (16+)</label>
+                            <input type="number" id="age" placeholder="e.g., 25">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Gender</label>
+                            <select id="gender">
+                                <option value="" disabled selected>Select Gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Weight</label>
+                            <div class="input-wrapper">
+                                <input type="number" id="weight" placeholder="e.g., 70">
+                                <select id="weight-unit">
+                                    <option value="kg">kg</option>
+                                    <option value="lb">lb</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Height</label>
+                            <div class="input-wrapper">
+                                <input type="number" step="0.01" id="height" placeholder="e.g., 1.75">
+                                <select id="height-unit">
+                                    <option value="m">m</option>
+                                    <option value="cm">cm</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button onclick="calcBMI()" class="btn submit-btn">Calculate</button>
+
+                        <div class="bmi-result-box">
+                            <p>Your BMI</p>
+                            <span id="bmi-output">--.-</span>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h3>Phi.tness</h3>
+            <p>
+                © 2025 Phi.tness. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
